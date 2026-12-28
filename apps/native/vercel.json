@@ -1,5 +1,5 @@
 {
-	"installCommand": "cd ../.. && bun install",
+	"installCommand": "cd ../.. && DATABASE_URL=postgresql://build-only bun install",
 	"buildCommand": "cd ../../packages/db && DATABASE_URL=postgresql://build-only bunx prisma generate && cd ../../apps/native && EXPO_PUBLIC_SERVER_URL=https://$VERCEL_PROJECT_PRODUCTION_URL bunx expo export --platform web",
 	"outputDirectory": "dist",
 	"framework": null,
