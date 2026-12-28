@@ -1,4 +1,5 @@
 {
+	"buildCommand": "cd ../../packages/db && bunx prisma generate && cd ../../apps/server && bun run build:vercel",
 	"outputDirectory": "public",
 	"rewrites": [{ "source": "/(.*)", "destination": "/api" }]
 }

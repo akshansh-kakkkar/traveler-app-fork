@@ -4,6 +4,7 @@
 	"main": "src/index.ts",
 	"scripts": {
 		"build": "tsdown",
+		"build:vercel": "bun build ./src/app.ts --target=node --format=esm --outfile=dist/app.mjs",
 		"check-types": "tsc -b",
 		"compile": "bun build --compile --minify --sourcemap --bytecode ./src/index.ts --outfile server",
 		"dev": "bun run --hot src/index.ts",
